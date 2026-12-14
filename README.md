@@ -1,4 +1,6 @@
 📌 Project Overview
+
+
 This project focuses on analyzing retail customer shopping behavior to uncover purchasing trends, customer preferences, product performance, discount usage, and revenue patterns.
 
 The goal is to transform raw customer shopping data into meaningful business insights that can help a retail company improve sales performance, customer engagement, customer loyalty, and marketing effectiveness.
