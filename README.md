@@ -1,3 +1,9 @@
+🛍️ Retail Customer Shopping Behavior Analysis
+
+
+End-to-End Data Analytics Project | Python • SQL Server • Power BI
+
+
 📌 Project Overview
 
 
